@@ -1,0 +1,71 @@
+/**
+ * 安全生产模块 - 页面标签靠左排列
+ * 用于 page-card header 插槽内的 el-tabs / 自定义标签
+ */
+@mixin ph-ehs-page-tabs-left {
+  ::v-deep .page-card__header {
+    justify-content: flex-start;
+
+    .card-control-groups {
+      flex: 1;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+  }
+
+  .m-page-tabs {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+
+    ::v-deep .el-tabs__header {
+      margin: 0;
+    }
+
+    ::v-deep .el-tabs__nav-wrap::after {
+      height: 0;
+    }
+
+    ::v-deep .el-tabs__nav-scroll {
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    ::v-deep .el-tabs__nav {
+      float: left;
+    }
+
+    ::v-deep .el-tabs__item {
+      text-align: left;
+    }
+  }
+}
+
+/**
+ * 内容区 el-tabs 靠左排列（如详情页工具栏）
+ */
+@mixin ph-ehs-body-tabs-left {
+  ::v-deep .el-tabs__header {
+    margin-bottom: 0;
+  }
+
+  ::v-deep .el-tabs__nav-wrap {
+    overflow: visible;
+  }
+
+  ::v-deep .el-tabs__nav-scroll {
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  ::v-deep .el-tabs__nav {
+    float: left;
+  }
+
+  ::v-deep .el-tabs__item {
+    text-align: left;
+  }
+}

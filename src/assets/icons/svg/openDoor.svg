@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="46px" height="46px" viewBox="0 0 46 46" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>开门备份 6</title>
+    <defs>
+        <circle id="path-1" cx="17" cy="17" r="17"></circle>
+        <filter x="-29.4%" y="-23.5%" width="158.8%" height="158.8%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="3" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.866666667   0 0 0 0 0.866666667   0 0 0 0 0.866666667  0 0 0 0.3 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#E9F4FE" offset="0%"></stop>
+            <stop stop-color="#CFE5FC" offset="100%"></stop>
+        </linearGradient>
+        <filter x="-109.8%" y="-76.0%" width="320.3%" height="266.1%" filterUnits="objectBoundingBox" id="filter-4">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.322560976   0 0 0 0 0.572342962   0 0 0 0 1  0 0 0 0.3 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+        <rect id="path-5" x="0" y="0.0157178206" width="10.625" height="14.875" rx="2"></rect>
+        <linearGradient x1="47.0684674%" y1="11.5553765%" x2="56.719327%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#8BC4FF" offset="0%"></stop>
+            <stop stop-color="#4F7AFF" offset="100%"></stop>
+        </linearGradient>
+        <path d="M2.99448051,0.37263906 L6.49422507,2.25657781 C6.81819348,2.43097243 7.0202304,2.76918024 7.0202304,3.13710552 L7.0202304,16.3034598 C7.0202304,16.8557446 6.57251515,17.3034598 6.0202304,17.3034598 C5.88703897,17.3034598 5.7551895,17.2768525 5.63242165,17.2251997 L1.27087365,15.3901413 C0.528981107,15.0780007 0.0464911645,14.3515443 0.0464911645,13.5466616 L0.0464911645,2.13369448 C0.0464911645,1.02912498 0.941921665,0.133694484 2.04649116,0.133694484 C2.3773886,0.133694484 2.70311614,0.215795437 2.99448051,0.37263906 Z" id="path-8"></path>
+    </defs>
+    <g id="01-门禁运行管理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="03-楼层列表-地图模式（冷库）" transform="translate(-526.000000, -756.000000)">
+            <g id="开门备份-6" transform="translate(532.000000, 760.000000)">
+                <g id="编组备份-11">
+                    <g id="椭圆形" opacity="0.901227679">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                        <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-1"></use>
+                    </g>
+                    <circle id="椭圆形" fill="url(#linearGradient-3)" cx="17" cy="17" r="12.75"></circle>
+                </g>
+                <g id="门禁备份" transform="translate(10.625000, 8.500000)">
+                    <g id="路径-5">
+                        <g transform="translate(0.543174, -0.000000)" id="编组-2">
+                            <g filter="url(#filter-4)" transform="translate(0.519326, 1.046782)">
+                                <mask id="mask-6" fill="white">
+                                    <use xlink:href="#path-5"></use>
+                                </mask>
+                                <rect stroke="#85BFFF" x="0.5" y="0.515717821" width="9.625" height="13.875" rx="2"></rect>
+                                <mask id="mask-9" fill="white">
+                                    <use xlink:href="#path-8"></use>
+                                </mask>
+                                <use id="路径-5" fill="url(#linearGradient-7)" fill-rule="nonzero" xlink:href="#path-8"></use>
+                                <line x1="4.541699" y1="7.45321782" x2="4.541699" y2="9.85981218" id="路径-2" stroke="#FFFFFF" stroke-linecap="round" mask="url(#mask-9)"></line>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,148 @@
+@import './config.scss';
+// table表格
+.detail-table {
+	.detail-table-content .el-col .detail-table-label {
+		padding: 9px 10px 9px 20px !important;
+		line-height: 22px;
+		color: #262626;
+		p {
+			color: var(--mainTextColor) !important;
+		}
+	}
+	.detail-table-value {
+		word-break: break-all !important;
+		color: var(--contentTextColor) !important;
+		p {
+			color: var(--contentTextColor) !important;
+		}
+	}
+}
+// 按钮
+.el-button--primary {
+	background-color: var(--primaryButtonColor) !important;
+	border-color: var(--primaryButtonColor) !important;
+	&:hover {
+		background-color: var(--primaryButtonHoverColor) !important;
+		border-color: var(--primaryButtonHoverColor) !important;
+	}
+	&.is-disabled {
+		background-color: var(--primaryButtonDisabledColor) !important;
+		border-color: var(--primaryButtonDisabledColor) !important;
+		color: var(--primaryButtonDisabledTextColor) !important;
+		&:hover {
+			background-color: var(--primaryButtonDisabledColor) !important;
+			border-color: var(--primaryButtonDisabledColor) !important;
+			color: var(--primaryButtonDisabledTextColor) !important;
+		}
+	}
+}
+
+.el-button {
+	vertical-align: middle;
+	font-size: $f12;
+	border-radius: $miniRadius;
+}
+
+.el-button--primary.is-plain {
+	background: var(--primaryPlainButtonColor) !important;
+	border-color: var(--plainButtonborderColor) !important;
+	&.is-disabled {
+		background: var(--primaryPlainButtonDisabledColor) !important;
+	}
+	&:hover {
+		background: var(--primaryPlainButtonHoverColor) !important;
+	}
+}
+
+.el-button--default {
+	&.is-plain {
+		&:hover {
+			background: var(--plainButtonHoverColor) !important;
+			color: var(--bisicColor) !important;
+			border-color: var(--plainButtonborderColor) !important;
+		}
+	}
+}
+
+.el-button--text {
+	color: var(--textButtonColor);
+	&.is-disabled {
+		color: var(--textButtonDisabledTextColor);
+		opacity: 0.3;
+		&:hover {
+			color: var(--textButtonDisabledTextColor);
+		}
+	}
+	&:hover {
+		opacity: 0.8;
+	}
+}
+// message
+.el-message {
+	&.el-message--warning {
+		.el-message__content,
+		.el-icon-warning {
+			color: var(--warningTextColor);
+		}
+	}
+	&.el-message--error {
+		.el-message__content,
+		.el-icon-error {
+			color: var(--errorTextColor);
+		}
+	}
+	&.el-message--success {
+		.el-message__content,
+		.el-icon-success {
+			color: var(--successTextColor);
+		}
+	}
+}
+// el-switch
+.el-switch {
+	.el-switch__core {
+		border-color: var(--border1Color) !important;
+		background-color: var(--border1Color) !important;
+	}
+	&.is-checked {
+		.el-switch__core {
+			border-color: var(--bisicColor) !important;
+			background-color: var(--bisicColor) !important;
+		}
+	}
+}
+
+.el-tree {
+	.el-tree-node__content {
+		height: 30px;
+		.label-name {
+			width: 100%;
+			white-space: nowrap;
+			overflow: hidden;
+			text-overflow: ellipsis;
+		}
+	}
+	.is-current {
+		> .el-tree-node__content {
+			background: var(--selectHighlightColor);
+			color: var(--bisicColor);
+		}
+	}
+	.el-tree-node__content > .el-tree-node__expand-icon {
+		margin-left: 12px;
+		padding: 6px 8px 6px 8px;
+	}
+  .el-tree-node__content:hover {   
+		background-color: #f5f7fa; 
+	}
+}
+
+.el-dropdown-menu{
+	.el-dropdown-menu__item {
+		&:hover{
+			background: var(--selectHighlightColor);
+			color: var(--bisicColor);
+		}
+	}
+}
+

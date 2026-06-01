@@ -1,0 +1,99 @@
+/*门户菜单*/
+$menuBg:#fff;
+$navBg:#3A5678;
+$navBg2:#8094ac;
+$navHoverBg:#2E4A6C;
+$navTitle:#fff;
+$navTitleFont:14px;
+$navItem: #595959;
+$navItemFont: 12px;
+$activeFont:#4F7AFF;
+/*页面内元素*/
+// 颜色
+$pageBg:#F4F6F9;
+$title: #262626; //页面主标题
+$mainText: #262626; //突出显示的文字
+$contentText: #595959; //正文
+$minorText: #595959; //次要文字
+$noteText: #8C8C8C; //注释文字
+$disableText: #BFBFBF;
+$border: #e9e9e9; //常规边框
+$tableBorder: #efefef; //常规边框
+$tableTh: #8C8C8C; //常规边框
+$tableTitle: #8C8C8C; //表头文字
+$formTitleBg: #FAFAFA; // 表单头背景色
+$svgColor:#8C8C8C;
+$tabBg:#F4F7FA; //tab切换按钮
+$green: #95d878;
+$online: #15AF15;
+$blue: #70A5FF;
+$blue2: #BAD3FF;
+$treeActive:#EBF5FF;
+$red: #f42530;
+$yel:#FFA940;
+$gray: #EAEAEA;
+$gray2: #ccc;
+$videoBg:#F5F7FA;
+$imageDefualtBg:#F4F7FA;
+
+$success:#15AF15;
+$warning:#FFA100;
+$danger:#FF3338;
+$Offline:#8C8C8C;
+
+$required:#FF5456;
+// 字号
+$f12:12px;
+$f14:14px;
+$f15:15px;
+$f16:16px;
+$f18:18px;
+$f20:20px;
+$f24:24px;
+//输入框行高
+$inputH: 30px;
+//圆角
+$mRadius: 4px;
+//小圆角
+$miniRadius: 2px;
+
+//动画
+//旋转
+@keyframes turn {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(359deg);
+    }
+}
+
+//告警提示  圆圈放大
+@keyframes warn {
+    0% {
+        -moz-transform: scale(0);
+        transform: scale(0);
+        opacity: 1;
+    }
+
+    100% {
+        -moz-transform: scale(1);
+        transform: scale(1);
+        opacity: 0;
+    }
+}
+
+@keyframes warn1 {
+    0% {
+        -o-transform: scale(0);
+        transform: scale(0);
+        opacity: 1;
+    }
+
+    100% {
+        -o-transform: scale(0.6);
+        transform: scale(0.6);
+        opacity: 0;
+    }
+}

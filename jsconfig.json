@@ -1,0 +1,14 @@
+{
+	"compilerOptions": {
+		"baseUrl": ".",
+		"paths": {
+			"@/*": ["src/*"],
+			"@libs/*": ["src/libs/*"]
+		},
+		"target": "ES6",
+		"module": "commonjs",
+		"allowSyntheticDefaultImports": true
+	},
+	"include": ["src/**/*", "src/store/modules/.js"],
+	"exclude": ["node_modules"]
+}

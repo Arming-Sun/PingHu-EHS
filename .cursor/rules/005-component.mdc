@@ -1,0 +1,23 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# 组件使用规范
+
+## 公共组件使用规范
+- 表格组件：请参考`docs/components/SpaceTablePage.md`文档实现
+- 详情表格组件：请参考`docs/components/DetailTable.md`文档实现
+- 详情抽屉组件：请参考`docs/components/DrawerDetail.md`文档实现
+- 工单系列组件：请参考`docs/components/SpaceWorkorder.md` 和 `docs/components/TaskTool.md`文档实现
+- 弹窗组件：请参考`docs/components/SpaceDialog.md`文档实现
+- 详情页面组件：请参考`docs/components/PageCard.md`文档实现
+- 树组件：请参考`docs/components/SpaceTree.md`文档实现
+- 工单表单组件：请参考`docs/components/RxForm.md`文档实现
+- 人员选择组件：请参考`docs/components/SpaceSelectPerson.md`文档实现
+- Excel上传组件：请参考`docs/components/SpaceExcelUpload.md`文档实现
+- 文件上传组件：请参考`docs/components/SpaceCommUploadfile.md`文档实现
+
+## 业务组件使用规范
+- 表格多按钮显示组件：请参考`docs/components/ButtonSet.md`文档实现
+

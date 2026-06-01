@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="46px" height="46px" viewBox="0 0 46 46" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>告警备份</title>
+    <defs>
+        <circle id="path-1" cx="17" cy="17" r="17"></circle>
+        <filter x="-29.4%" y="-23.5%" width="158.8%" height="158.8%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="3" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.866666667   0 0 0 0 0.866666667   0 0 0 0 0.866666667  0 0 0 0.3 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="0.207799294%" x2="50%" y2="98.4137458%" id="linearGradient-3">
+            <stop stop-color="#FFF9F9" offset="0%"></stop>
+            <stop stop-color="#FFD2D2" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FFA6A6" offset="0%"></stop>
+            <stop stop-color="#FA5151" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FFA6A6" offset="0%"></stop>
+            <stop stop-color="#FA5151" offset="100%"></stop>
+        </linearGradient>
+        <rect id="path-6" x="0" y="0" width="10.625" height="14.875" rx="2"></rect>
+        <filter x="-65.9%" y="-33.6%" width="231.8%" height="194.1%" filterUnits="objectBoundingBox" id="filter-7">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.980392157   0 0 0 0 0.317647059   0 0 0 0 0.317647059  0 0 0 0.3 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="01-门禁运行管理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="03-楼层列表-地图模式（冷库）" transform="translate(-714.000000, -756.000000)">
+            <g id="告警备份" transform="translate(720.000000, 760.000000)">
+                <g id="编组备份-11">
+                    <g id="椭圆形" opacity="0.901227679">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                        <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-1"></use>
+                    </g>
+                    <circle id="椭圆形" fill="url(#linearGradient-3)" cx="17" cy="17" r="12.75"></circle>
+                    <path d="M25.5897729,13.8136632 L24.9180699,13.8287691 C25.9595036,15.1566654 26.3321747,16.9724898 25.7524802,18.7309926 C25.5518224,19.3389924 25.2491392,19.8863263 24.876872,20.36944 L25.5514185,20.3543664 C25.8433256,19.9113682 26.0865061,19.4281575 26.2594564,18.9030382 C26.8528996,17.1023035 26.546032,15.2485285 25.589789,13.8136632 L25.5897729,13.8136632 Z M23.9915701,14.5428979 L23.2889445,14.5693937 C23.408386,14.7947542 23.5178754,15.0275625 23.6052795,15.2757837 C24.0802021,16.6241981 23.9669645,18.0436667 23.4029414,19.2573722 L24.0958088,19.2314902 C24.6202012,17.9433055 24.7020476,16.4741894 24.2087556,15.0721047 C24.1445354,14.889994 24.0713809,14.714281 23.9915701,14.5428979 Z M9.08725145,13.828753 L8.41587156,13.8125 C7.45701131,15.2456043 7.14697714,17.0990238 7.73736686,18.9008086 C7.90950934,19.426138 8.15194669,19.9097687 8.44290059,20.3533001 L9.11743091,20.3696339 C8.74600383,19.8859063 8.44414461,19.3379261 8.24489232,18.7295224 C7.66789594,16.9700664 8.04371746,15.1547589 9.0872676,13.828753 L9.08725145,13.828753 Z M10.7150036,14.5719141 L10.0125072,14.5443357 C9.93255098,14.7155412 9.85902489,14.8914642 9.79469159,15.0733487 C9.29889541,16.4745772 9.37820535,17.9437255 9.90051357,19.2327342 L10.5931548,19.2599894 C10.0312643,18.0451369 9.92062783,16.6256683 10.3977638,15.2778679 C10.4854587,15.0299859 10.595352,14.7971614 10.7150036,14.5719141 L10.7150036,14.5719141 Z" id="形状" fill="url(#linearGradient-4)" fill-rule="nonzero"></path>
+                </g>
+                <g id="门禁备份" transform="translate(11.687500, 9.562500)" fill-rule="nonzero">
+                    <g id="矩形">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-7)" xlink:href="#path-6"></use>
+                        <use fill="url(#linearGradient-5)" xlink:href="#path-6"></use>
+                    </g>
+                    <polygon id="路径" fill="#FFFFFF" points="6.25449357 5.3125 4.40348574 5.3125 3.1875 8.30166778 4.65857998 8.30166778 4.19505105 10.4424764 6.84284434 7.02262722 5.37137587 7.02262722"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

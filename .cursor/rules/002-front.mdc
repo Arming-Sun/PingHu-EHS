@@ -1,0 +1,91 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# 开发代码风格规范
+
+## 代码风格规范
+
+### 语法环境
+- vue文件使用Vue@2.6.12版本
+- 样式采用sass@1.46.0
+- UI框架使用Element-ui@2.15.6
+- 不要随便安装第三方依赖
+- 不要随意更改`node_modules`文件
+- 不要更改 `main.js` 和 `package.json` 文件
+- 如果项目中已有组件，请不要重复造轮子！
+
+### Vue文件结构
+- template 中的 class 命名采用 kebab-case 命名法
+- script 中的方法采用 camelCase 命名法
+- 组件的 props 必须指定类型和默认值
+- methods 中的方法需要添加注释说明功能
+
+## 组件规范
+
+### 基础组件规范
+- 公共基础组件是以 `Space` 前缀命名，如 `SpaceDialog`、`SpaceSelectPerson`、`SpaceTablePage` 等，当遇到使用表格、弹窗、选人等，优先使用公共组件
+- Dialog类组件应统一使用 `space-dialog` 作为基础组件
+- 表单类组件应统一使用 `el-form` 和 `el-form-item` 结构
+- 如果是新增组件，请输出相关的开发文档
+- 不要再去重新造轮子，如果有使用公共组件的地方，请直接使用目前已有的公共组件！
+- `SpaceTablePage`、`PageCard`, `DetailTable`等公共组件已经全局注册过了，在页面中请直接使用！不要再使用`src/components/SpaceTablePage`和`src/components/PageBox`组件！
+- 表格`操作`列，请使用 `columnAfter` slot 去实现，不要另起slot
+
+### 组件使用规范
+- space-table-page 使用方法参考`docs/space-table-page.md`文档进行生成
+- `el-descriptions`组件请使用`DetailTable`组件进行替换
+
+### 页面组件规范
+- 页面组件应放置在 `src/views` 目录下，不要修改`src/pages`目前下的文件，如需要修改，请进行二次确认
+- 子组件应放置在当前页面目录下的 `components` 或 `Dialog` 文件夹中
+- 弹窗组件应以 `Pop` 或 `Dialog` 结尾，如 `contentPop`、`AlterationPop`
+- 页面默认要以`page-card`为祖节点，如`<page-card :title="$route.meta.title" border :go-back="goBack">...</page-card>`
+- 页面跳转不能使用动态路由，参数传递采用params
+- 新增、编辑表单页面使用`src/components/FormBox.vue` 组件
+- `ButtonSet` 组件，只有当表格操作栏按钮数量超过了3个才使用，否则就用button
+
+## 路由规范
+- 如果是新的菜单，则需在`src/router/index.js`中自动追加上该页面的路由
+- 如果新增的页面是详情页或编辑页面，则需在对应的`children`下补充该页面路由
+- 不要在`src/views`目录下新建路由文件，所有的路由管理应该放在`src/router`下
+
+## 样式规范
+
+### SCSS使用规范
+- 组件样式应添加 `scoped` 属性
+- 公共样式类应明确命名，避免样式冲突
+- 使用 SCSS 嵌套语法提高样式可维护性
+- 不要使用 `/deep/`, 统一使用`::v-deep`代替
+
+
+### API调用规范
+- API 引用应从 `@/api` 目录下引入
+- API 命名应遵循模块化原则，使用import导入，如 `import { listService } from '@/api`
+
+
+## 状态管理
+
+### 数据流转
+- 组件内部状态使用 data 管理
+- 组件间通信优先使用 props 和 emit
+- 复杂状态管理考虑使用 Vuex
+
+
+## 性能优化
+
+### 组件优化
+- 合理使用 v-if 和 v-show
+- 大列表数据应考虑分页或虚拟滚动
+- 及时销毁不需要的事件监听和定时器
+
+## 注释规范
+
+### 代码注释
+- 组件的 props 需要注释说明用途
+- 复杂的业务逻辑需要添加注释
+- methods 中的方法需要注释说明功能和参数
+
+
+

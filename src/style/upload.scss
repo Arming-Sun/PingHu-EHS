@@ -1,0 +1,36 @@
+.space-upload {
+	.el-upload {
+		text-align: left;
+	}
+	.upload-tips {
+		font-size: 12px;
+		color: #bfbfbf;
+		line-height: 22px;
+		margin-bottom: 8px;
+	}
+	.el-image {
+		width: 104px;
+		height: 104px;
+	}
+	.upload-img {
+		width: 104px;
+		height: 104px;
+		border: 1px dashed var(--border1Color);
+		border-radius: 2px;
+		text-align: center;
+		.iconfont {
+			display: inline-block;
+			width: 24px;
+			height: 24px;
+			font-size: 16px;
+			color: var(--mainTextColor);
+			margin-top: 25px;
+			margin-bottom: 8px;
+		}
+		p {
+			line-height: 22px;
+			font-size: 12px;
+			color: var(--mainTextColor);
+		}
+	}
+}

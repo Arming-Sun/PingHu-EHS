@@ -1,0 +1,65 @@
+{
+  "id": "1658051",
+  "name": "  大屏",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "13206836",
+      "name": "火情",
+      "font_class": "huoqing",
+      "unicode": "e6fb",
+      "unicode_decimal": 59131
+    },
+    {
+      "icon_id": "13206837",
+      "name": "治安",
+      "font_class": "zhian",
+      "unicode": "e6fc",
+      "unicode_decimal": 59132
+    },
+    {
+      "icon_id": "13154193",
+      "name": "冷水",
+      "font_class": "lengshui",
+      "unicode": "e6f5",
+      "unicode_decimal": 59125
+    },
+    {
+      "icon_id": "13154194",
+      "name": "电",
+      "font_class": "dian",
+      "unicode": "e6f6",
+      "unicode_decimal": 59126
+    },
+    {
+      "icon_id": "13154195",
+      "name": "热水",
+      "font_class": "reshui",
+      "unicode": "e6fa",
+      "unicode_decimal": 59130
+    },
+    {
+      "icon_id": "13157110",
+      "name": "生活",
+      "font_class": "shenghuo",
+      "unicode": "e6f7",
+      "unicode_decimal": 59127
+    },
+    {
+      "icon_id": "13157111",
+      "name": "照明",
+      "font_class": "zhaoming",
+      "unicode": "e6f8",
+      "unicode_decimal": 59128
+    },
+    {
+      "icon_id": "13157112",
+      "name": "空调",
+      "font_class": "kongtiao",
+      "unicode": "e6f9",
+      "unicode_decimal": 59129
+    }
+  ]
+}

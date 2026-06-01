@@ -1,0 +1,10 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# API 接口规范
+
+## 接口规范
+- 项目中的页面不需要生成API接口调用
+- 所有页面测试数据采用mock数据展示

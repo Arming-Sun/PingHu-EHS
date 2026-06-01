@@ -1,0 +1,42 @@
+server:
+  # 云服务器需对外提供 API 时绑定所有网卡；仅 127.0.0.1 时公网浏览器无法访问
+  address: ${SERVER_ADDRESS:0.0.0.0}
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: emergency-system
+  # 数据库账号必须与 PostgreSQL 实例一致。勿把生产密码提交仓库，请在服务器用环境变量覆盖：
+  # export SPRING_DATASOURCE_URL=jdbc:postgresql://127.0.0.1:5432/emergency_system
+  # export SPRING_DATASOURCE_USERNAME=postgres
+  # export SPRING_DATASOURCE_PASSWORD='你的真实密码'
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/emergency_system}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD:postgres}
+    driver-class-name: org.postgresql.Driver
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:localhost}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      password: ${SPRING_DATA_REDIS_PASSWORD:}
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto
+  mapper-locations: classpath*:mapper/**/*.xml
+
+# 高德 Key：请在环境变量 AMAP_KEY 中配置，勿将真实 Key 提交至仓库
+amap:
+  key: ${AMAP_KEY:}
+
+jwt:
+  expire-seconds: ${JWT_EXPIRE_SECONDS:604800}
+
+logging:
+  level:
+    com.arming.emergency.mapper: debug

@@ -1,0 +1,208 @@
+.form-group-card {
+	position: relative;
+	width: 100%;
+	border: 1px solid var(--border2Color);
+	margin-bottom: 20px;
+	.form-group-card-title {
+		width: 100%;
+		padding: 5px 20px;
+		height: 40px;
+		box-sizing: border-box;
+		background: #fafafa;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		p {
+			font-size: 12px;
+			line-height: 30px;
+			color: #565656;
+			font-weight: bold;
+			&.delete {
+				cursor: pointer;
+				color: #ff5456;
+			}
+		}
+	}
+	.form-group-card-body {
+		border-top: 1px solid var(--border2Color);
+		padding: 20px 20px 0px 20px;
+		.has-suffix {
+			position: relative;
+			.suffix {
+				position: absolute;
+				width: 28px;
+				height: 14px;
+				right: -18px;
+				bottom: 28px;
+				i.iconfont {
+					font-size: 14px;
+					cursor: pointer;
+					color: var(--bisicColor);
+					&:first-child {
+						margin-right: 10px;
+					}
+				}
+			}
+		}
+	}
+}
+.el-form {
+	&.el-form--label-top {
+		.el-form-item {
+			margin-bottom: 20px;
+			.el-form-item__label {
+				line-height: 20px;
+				color: var(--mainTextColor);
+				padding-bottom: 8px;
+				position: relative;
+			}
+			.el-form-item__content {
+				line-height: 30px;
+				.el-select {
+					width: 100%;
+				}
+				.el-input-group__append,
+				.el-input-group__append {
+					.el-select {
+						width: unset;
+					}
+				}
+			}
+		}
+	}
+	&:not(.el-form--label-top) {
+		.el-form-item {
+			margin-bottom: 20px;
+			.el-form-item__label {
+				line-height: 30px;
+				color: var(--mainTextColor);
+			}
+			.el-form-item__content {
+				line-height: 30px;
+				.el-select {
+					width: 100%;
+				}
+				.el-input-group__append,
+				.el-input-group__append {
+					.el-select {
+						width: unset;
+					}
+				}
+			}
+		}
+	}
+	.form-group-card {
+		.form-group-card-title {
+			font-family: PingFangSC-Medium;
+			font-size: 12px;
+			color: var(--contentTextColor);
+		}
+	}
+}
+.el-form{
+	&.el-form--label-right {
+		.el-form-item {
+			margin-bottom: 20px;
+			.el-form-item__label {
+				position: relative;
+				line-height: 30px;
+				padding-right: 20px;
+			}
+		}
+	}
+	.el-form-item__error{
+		z-index: 100;
+	}
+}
+.el-input__inner[type='number'] {
+	padding-right: 0;
+}
+.el-form{
+	.el-form-item {
+		margin-bottom: 20px;
+		.el-form-item__label {
+			position: relative;
+			line-height: 30px;
+			padding-right: 20px;
+		}
+	}
+	.el-form-item__error{
+		z-index: 100;
+	}
+}
+.el-form--label-top
+	.el-form-item.is-required:not(.is-no-asterisk)
+	.el-form-item__label-wrap
+	> .el-form-item__label:before,
+.el-form--label-top .el-form-item.is-required:not(.is-no-asterisk) > .el-form-item__label:before {
+	content: '';
+	margin-left: 0;
+	margin-right: 0;
+}
+.el-form--label-top
+	.el-form-item.is-required:not(.is-no-asterisk)
+	.el-form-item__label-wrap
+	> .el-form-item__label:before,
+.el-form--label-top .el-form-item.is-required:not(.is-no-asterisk) > .el-form-item__label:after {
+	content: '*';
+	color: #ff3338;
+	margin-left: 4px;
+	position: absolute;
+	font-size: 16px;
+	font-weight: bold;
+	top: 2px;
+}
+.el-form-item.is-required:not(.is-no-asterisk) .el-form-item__label-wrap > .el-form-item__label:before,
+ .el-form-item.is-required:not(.is-no-asterisk) > .el-form-item__label:before {
+    content: '*';
+		color: #ff3338;
+		position: absolute;
+		font-size: 16px;
+		font-weight: bold;
+		top: 2px;
+		margin-left: -12px;
+}
+.el-form--label-top
+	.upload-item.is-required:not(.is-no-asterisk)
+	.el-form-item__label-wrap
+	> .el-form-item__label:before,
+.el-form--label-top .upload-item.is-required:not(.is-no-asterisk) > .el-form-item__label:after {
+	display: none;
+}
+.upload-label {
+	float: right;
+	position: relative;
+	span {
+		color: var(--contentTextColor);
+		margin-left: 15px;
+		font-weight: normal;
+	}
+	i {
+		color: #ff3338;
+		font-style: normal;
+		position: absolute;
+		font-size: 16px;
+		font-weight: bold;
+		top: 2px;
+	}
+}
+.el-upload-list__item-name {
+	font-size: 12px;
+	font-weight: normal;
+}
+.el-table th > .cell {
+	padding-left: 20px !important;
+}
+.required {
+	color: #ff3338;
+	font-style: normal;
+	margin-left: 5px;
+	position: relative;
+	&::before {
+		position: absolute;
+		top: 0;
+	}
+}
+.el-dropdown-menu__item{
+	font-size: 12px;
+}

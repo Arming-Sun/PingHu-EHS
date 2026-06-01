@@ -1,0 +1,51 @@
+// sidebar
+$menuText:#bfcbd9;
+$menuActiveText:#409EFF;
+$subMenuActiveText:#f4f4f5; //https://github.com/ElemeFE/element/issues/12951
+/** !
+* FileName      : variables
+* Version       : v1.0.0
+* Description   : css 变量
+* Author        : 1200 1053182739@qq.com
+* Created       : 2021-03-01 18:03
+**/
+/*门户菜单*/
+$menuBg: #fff;
+$navBg: #475c76;
+$navBg2: #8094ac;
+$navHoverBg: #384c65;
+$navTitle: #fff;
+$navTitleFont: 14px;
+$navItem: var(--contentTextColor);
+$navItemFont: 12px;
+$activeFont: var(--bisicColor);
+/*页面内元素*/
+// 颜色
+$pageBg: #F4F6F9;
+$title: var(--mainTextColor); //页面主标题
+$mainText: var(--mainTextColor); //突出显示的文字
+$contentText: var(--contentTextColor); //正文
+$minorText: var(--contentTextColor); //次要文字
+$disableText: #bfbfbf;
+$border: var(--border2Color); //常规边框
+$tableBorder: #efefef; //常规边框
+$tableTh: #8c8c8c; //常规边框
+$noteText: #8c8c8c; //注释文字
+$green: #95d878;
+$blue: #70a5ff;
+$red: #f42530;
+$yel: #ffa940;
+$gray: #eaeaea;
+// 字号
+$f12: 12px;
+$f14: 14px;
+$f15: 15px;
+$f16: 16px;
+$f18: 18px;
+$f20: 20px;
+$f24: 24px;
+//输入框行高
+$inputH: 30px;
+//圆角
+$mRadius: 4px;
+$mBtnRadius: 2px;
